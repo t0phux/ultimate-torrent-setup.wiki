@@ -428,7 +428,7 @@ sudo rm Radarr.*.linux-core-x64.tar.gz
 
 sudo chown -R radarr:media /opt/Radarr
 
-sudo curl https://raw.githubusercontent.com/xombiemp/ultimate-torrent-setup/master/radarr.service -o /etc/systemd/system/radarr.service
+sudo curl https://raw.githubusercontent.com/t0phux/ultimate-torrent-setup/new_branch/radarr.service -o /etc/systemd/system/radarr.service
 
 sudo systemctl enable --now radarr.service
 
